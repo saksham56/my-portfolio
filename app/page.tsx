@@ -17,6 +17,7 @@ export default function Home() {
       </ul>
 
       <h2 className="mt-8 text-2xl font-semibold">Contact</h2>
+      <p className="mt-2">Open to freelance projects. Let&apos;s build something together!</p>
       <a href="https://github.com/saksham56" className="text-blue-500 underline">My GitHub</a>
     </main>
   );
