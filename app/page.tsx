@@ -1,7 +1,7 @@
 export default function Home() {
   return (
     <main className="mx-auto max-w-2xl p-8">
-      <h1 className="text-4xl font-bold">Saksham Dangi</h1>
+      <h1 className="text-4xl font-bold text-blue-400">Saksham Dangi</h1>
       <p className="mt-2 text-xl text-gray-500">Aspiring Web Developer</p>
 
       <h2 className="mt-8 text-2xl font-semibold">About me</h2>
