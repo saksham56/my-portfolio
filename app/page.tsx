@@ -10,8 +10,8 @@ export default function Home() {
       <h2 className="mt-8 text-2xl font-semibold">Skills</h2>
       <ul className="mt-2 list-disc pl-6">
         <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
+        <li>Next.js</li>
+        <li>Java</li>
         <li>Git</li>
         <li>Supabase</li>
       </ul>
