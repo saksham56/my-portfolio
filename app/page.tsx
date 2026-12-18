@@ -15,6 +15,11 @@ export default function Home() {
         <li>Git</li>
         <li>Supabase</li>
       </ul>
+      <h2 className="mt-8 text-2xl font-semibold">Projects</h2>
+      <ul className="mt-2 list-disc pl-6"></ul>
+      <p className="mt-2">Coming soon: BizBot, an AI receptionist for small businesses.
+        
+      </p>
 
       <h2 className="mt-8 text-2xl font-semibold">Contact</h2>
       <p className="mt-2">Open to freelance projects. Let&apos;s build something together!</p>
